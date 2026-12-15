@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "as_of": "2026-12-14",
+ "updated": "2026-12-16",
+ "as_of": "2026-12-15",
  "primary_run": "r1",
  "runs": [
   {
@@ -62,7 +62,8 @@
      "2026-12-09",
      "2026-12-10",
      "2026-12-11",
-     "2026-12-14"
+     "2026-12-14",
+     "2026-12-15"
     ],
     "accounts": [
      {
@@ -124,7 +125,8 @@
        104121.11,
        103193.95,
        102800.04,
-       102446.66
+       102446.66,
+       101724.95
       ]
      },
      {
@@ -186,7 +188,8 @@
        98339.99,
        96796.57,
        96927.82,
-       96112.01
+       96112.01,
+       94420.27
       ]
      },
      {
@@ -248,7 +251,8 @@
        95724.6,
        92917.91,
        93154.33,
-       92116.19
+       92116.19,
+       90945.97
       ]
      },
      {
@@ -310,22 +314,23 @@
        98200.48,
        96057.75,
        96186.9,
-       95294.54
+       95294.54,
+       93991.3
       ]
      }
     ]
    },
    "totals": {
-    "ai": 102446.66,
-    "random": 96112.01,
-    "spy_hold": 92116.19,
-    "equal_hold": 95294.54
+    "ai": 101724.95,
+    "random": 94420.27,
+    "spy_hold": 90945.97,
+    "equal_hold": 93991.3
    },
    "account": {
-    "cash": 55012.6,
-    "holdings_value": 47434.06,
-    "total_equity": 102446.66,
-    "return_pct": 0.0245
+    "cash": 62318.06,
+    "holdings_value": 39406.89,
+    "total_equity": 101724.95,
+    "return_pct": 0.0172
    },
    "positions": [
     {
@@ -333,85 +338,72 @@
      "sector": "Financials",
      "shares": 24.0,
      "avg_cost": 585.3108,
-     "price": 656.65,
-     "value": 15759.6,
-     "unrealized": 1712.14,
-     "return_pct": 0.1219,
-     "weight": 0.1538
+     "price": 639.88,
+     "value": 15357.12,
+     "unrealized": 1309.66,
+     "return_pct": 0.0932,
+     "weight": 0.151
     },
     {
      "ticker": "LLY",
      "sector": "Healthcare",
      "shares": 10.0,
      "avg_cost": 1174.4123,
-     "price": 1363.35,
-     "value": 13633.5,
-     "unrealized": 1889.38,
-     "return_pct": 0.1609,
-     "weight": 0.1331
+     "price": 1347.48,
+     "value": 13474.8,
+     "unrealized": 1730.68,
+     "return_pct": 0.1474,
+     "weight": 0.1325
     },
     {
      "ticker": "KO",
      "sector": "Consumer",
      "shares": 73.0,
      "avg_cost": 97.6891,
-     "price": 93.43,
-     "value": 6820.39,
-     "unrealized": -310.91,
-     "return_pct": -0.0436,
-     "weight": 0.0666
-    },
-    {
-     "ticker": "CVX",
-     "sector": "Energy",
-     "shares": 24.0,
-     "avg_cost": 213.7968,
-     "price": 196.88,
-     "value": 4725.12,
-     "unrealized": -406.0,
-     "return_pct": -0.0791,
-     "weight": 0.0461
+     "price": 93.33,
+     "value": 6813.09,
+     "unrealized": -318.21,
+     "return_pct": -0.0446,
+     "weight": 0.067
     },
     {
      "ticker": "DIS",
      "sector": "Communication",
      "shares": 29.0,
      "avg_cost": 120.739,
-     "price": 132.21,
-     "value": 3834.09,
-     "unrealized": 332.66,
-     "return_pct": 0.095,
-     "weight": 0.0374
-    },
-    {
-     "ticker": "AAPL",
-     "sector": "Technology",
-     "shares": 8.0,
-     "avg_cost": 353.7597,
-     "price": 332.67,
-     "value": 2661.36,
-     "unrealized": -168.72,
-     "return_pct": -0.0596,
-     "weight": 0.026
+     "price": 129.72,
+     "value": 3761.88,
+     "unrealized": 260.45,
+     "return_pct": 0.0744,
+     "weight": 0.037
     }
    ],
    "pending_orders": [
     {
-     "ticker": "CVX",
+     "ticker": "DIS",
      "side": "SELL",
-     "shares": 24,
-     "created_date": "2026-12-14",
+     "shares": 29,
+     "created_date": "2026-12-15",
      "confidence": 0.5
-    },
-    {
-     "ticker": "AAPL",
-     "side": "SELL",
-     "shares": 8,
-     "created_date": "2026-12-14",
-     "confidence": 0.54
     }
    ],
    "trades": [
+    {
+     "date": "2026-12-15",
+     "ticker": "AAPL",
+     "side": "SELL",
+     "shares": 8.0,
+     "price": 332.0439,
+     "value": 2656.35
+    },
+    {
+     "date": "2026-12-15",
+     "ticker": "CVX",
+     "side": "SELL",
+     "shares": 24.0,
+     "price": 193.7131,
+     "value": 4649.11
+    },
     {
      "date": "2026-12-09",
      "ticker": "AAPL",
@@ -1294,7 +1286,8 @@
    "2026-12-09",
    "2026-12-10",
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "accounts": [
    {
@@ -1356,7 +1349,8 @@
      104121.11,
      103193.95,
      102800.04,
-     102446.66
+     102446.66,
+     101724.95
     ]
    },
    {
@@ -1418,7 +1412,8 @@
      98339.99,
      96796.57,
      96927.82,
-     96112.01
+     96112.01,
+     94420.27
     ]
    },
    {
@@ -1480,7 +1475,8 @@
      95724.6,
      92917.91,
      93154.33,
-     92116.19
+     92116.19,
+     90945.97
     ]
    },
    {
@@ -1542,22 +1538,23 @@
      98200.48,
      96057.75,
      96186.9,
-     95294.54
+     95294.54,
+     93991.3
     ]
    }
   ]
  },
  "totals": {
-  "ai": 102446.66,
-  "random": 96112.01,
-  "spy_hold": 92116.19,
-  "equal_hold": 95294.54
+  "ai": 101724.95,
+  "random": 94420.27,
+  "spy_hold": 90945.97,
+  "equal_hold": 93991.3
  },
  "account": {
-  "cash": 55012.6,
-  "holdings_value": 47434.06,
-  "total_equity": 102446.66,
-  "return_pct": 0.0245
+  "cash": 62318.06,
+  "holdings_value": 39406.89,
+  "total_equity": 101724.95,
+  "return_pct": 0.0172
  },
  "positions": [
   {
@@ -1565,85 +1562,72 @@
    "sector": "Financials",
    "shares": 24.0,
    "avg_cost": 585.3108,
-   "price": 656.65,
-   "value": 15759.6,
-   "unrealized": 1712.14,
-   "return_pct": 0.1219,
-   "weight": 0.1538
+   "price": 639.88,
+   "value": 15357.12,
+   "unrealized": 1309.66,
+   "return_pct": 0.0932,
+   "weight": 0.151
   },
   {
    "ticker": "LLY",
    "sector": "Healthcare",
    "shares": 10.0,
    "avg_cost": 1174.4123,
-   "price": 1363.35,
-   "value": 13633.5,
-   "unrealized": 1889.38,
-   "return_pct": 0.1609,
-   "weight": 0.1331
+   "price": 1347.48,
+   "value": 13474.8,
+   "unrealized": 1730.68,
+   "return_pct": 0.1474,
+   "weight": 0.1325
   },
   {
    "ticker": "KO",
    "sector": "Consumer",
    "shares": 73.0,
    "avg_cost": 97.6891,
-   "price": 93.43,
-   "value": 6820.39,
-   "unrealized": -310.91,
-   "return_pct": -0.0436,
-   "weight": 0.0666
-  },
-  {
-   "ticker": "CVX",
-   "sector": "Energy",
-   "shares": 24.0,
-   "avg_cost": 213.7968,
-   "price": 196.88,
-   "value": 4725.12,
-   "unrealized": -406.0,
-   "return_pct": -0.0791,
-   "weight": 0.0461
+   "price": 93.33,
+   "value": 6813.09,
+   "unrealized": -318.21,
+   "return_pct": -0.0446,
+   "weight": 0.067
   },
   {
    "ticker": "DIS",
    "sector": "Communication",
    "shares": 29.0,
    "avg_cost": 120.739,
-   "price": 132.21,
-   "value": 3834.09,
-   "unrealized": 332.66,
-   "return_pct": 0.095,
-   "weight": 0.0374
-  },
-  {
-   "ticker": "AAPL",
-   "sector": "Technology",
-   "shares": 8.0,
-   "avg_cost": 353.7597,
-   "price": 332.67,
-   "value": 2661.36,
-   "unrealized": -168.72,
-   "return_pct": -0.0596,
-   "weight": 0.026
+   "price": 129.72,
+   "value": 3761.88,
+   "unrealized": 260.45,
+   "return_pct": 0.0744,
+   "weight": 0.037
   }
  ],
  "pending_orders": [
   {
-   "ticker": "CVX",
+   "ticker": "DIS",
    "side": "SELL",
-   "shares": 24,
-   "created_date": "2026-12-14",
+   "shares": 29,
+   "created_date": "2026-12-15",
    "confidence": 0.5
-  },
-  {
-   "ticker": "AAPL",
-   "side": "SELL",
-   "shares": 8,
-   "created_date": "2026-12-14",
-   "confidence": 0.54
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-15",
+   "ticker": "AAPL",
+   "side": "SELL",
+   "shares": 8.0,
+   "price": 332.0439,
+   "value": 2656.35
+  },
+  {
+   "date": "2026-12-15",
+   "ticker": "CVX",
+   "side": "SELL",
+   "shares": 24.0,
+   "price": 193.7131,
+   "value": 4649.11
+  },
   {
    "date": "2026-12-09",
    "ticker": "AAPL",
@@ -2462,6 +2446,7 @@
   }
  ],
  "days": [
+  "2026-12-15",
   "2026-12-14",
   "2026-12-08",
   "2026-12-04",
@@ -2546,10 +2531,10 @@
   {
    "source": "chair",
    "label": "議長",
-   "n": 226,
-   "accuracy": 0.562,
+   "n": 229,
+   "accuracy": 0.563,
    "avg_stated_confidence": 0.516,
-   "calibration_gap": -0.046,
+   "calibration_gap": -0.047,
    "avg_residual_on_directional": 0.0287,
    "reliable": true
   },
@@ -2576,11 +2561,11 @@
   {
    "source": "macro",
    "label": "マクロ",
-   "n": 223,
-   "accuracy": 0.587,
-   "avg_stated_confidence": 0.475,
-   "calibration_gap": -0.112,
-   "avg_residual_on_directional": 0.0609,
+   "n": 231,
+   "accuracy": 0.589,
+   "avg_stated_confidence": 0.476,
+   "calibration_gap": -0.113,
+   "avg_residual_on_directional": 0.0663,
    "reliable": true
   }
  ],
@@ -2588,17 +2573,17 @@
  "calibration": [
   {
    "range": "0.0-0.5",
-   "n": 183,
+   "n": 185,
    "stated_confidence": 0.443,
    "actual_accuracy": 0.568,
-   "gap": -0.126
+   "gap": -0.125
   },
   {
    "range": "0.5-0.6",
-   "n": 485,
+   "n": 494,
    "stated_confidence": 0.528,
-   "actual_accuracy": 0.614,
-   "gap": -0.086
+   "actual_accuracy": 0.615,
+   "gap": -0.088
   },
   {
    "range": "0.6-0.7",
@@ -2616,15 +2601,15 @@
   }
  ],
  "predictions": {
-  "recorded": 1505,
-  "scored": 742,
-  "awaiting": 763,
+  "recorded": 1537,
+  "scored": 753,
+  "awaiting": 784,
   "scorecard": {
    "chair": {
-    "n": 226,
-    "accuracy": 0.562,
+    "n": 229,
+    "accuracy": 0.563,
     "avg_stated_confidence": 0.516,
-    "calibration_gap": -0.046,
+    "calibration_gap": -0.047,
     "avg_residual_on_directional": 0.0287,
     "reliable": true
    },
@@ -2645,11 +2630,11 @@
     "reliable": true
    },
    "macro": {
-    "n": 223,
-    "accuracy": 0.587,
-    "avg_stated_confidence": 0.475,
-    "calibration_gap": -0.112,
-    "avg_residual_on_directional": 0.0609,
+    "n": 231,
+    "accuracy": 0.589,
+    "avg_stated_confidence": 0.476,
+    "calibration_gap": -0.113,
+    "avg_residual_on_directional": 0.0663,
     "reliable": true
    },
    "_note": "n が 30 未満の成績は統計的にほぼ無意味。個別株の残差リターンはノイズが大きく、少ないサンプルの的中率で「誰が優秀か」を判断してはいけない。calibration_gap(申告した確信度 − 実際の的中率)が正なら自信過剰。"
@@ -2657,17 +2642,17 @@
   "calibration": [
    {
     "range": "0.0-0.5",
-    "n": 183,
+    "n": 185,
     "stated_confidence": 0.443,
     "actual_accuracy": 0.568,
-    "gap": -0.126
+    "gap": -0.125
    },
    {
     "range": "0.5-0.6",
-    "n": 485,
+    "n": 494,
     "stated_confidence": 0.528,
-    "actual_accuracy": 0.614,
-    "gap": -0.086
+    "actual_accuracy": 0.615,
+    "gap": -0.088
    },
    {
     "range": "0.6-0.7",
