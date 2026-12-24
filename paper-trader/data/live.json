@@ -1,0 +1,317 @@
+{
+ "at": "2026-12-24T19:37:39.314039+00:00",
+ "as_of_close": "2026-12-23",
+ "quotes": {
+  "AAPL": {
+   "price": 345.67,
+   "prev_close": 342.43,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "AMD": {
+   "price": 481.1,
+   "prev_close": 487.62,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "AMZN": {
+   "price": 274.21,
+   "prev_close": 273.24,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "AVGO": {
+   "price": 398.38,
+   "prev_close": 399.65,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "BA": {
+   "price": 162.22,
+   "prev_close": 161.19,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "BAC": {
+   "price": 47.45,
+   "prev_close": 46.89,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "CAT": {
+   "price": 588.78,
+   "prev_close": 586.4,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "COST": {
+   "price": 1051.81,
+   "prev_close": 1046.57,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "CVX": {
+   "price": 209.73,
+   "prev_close": 208.5,
+   "at": "2026-12-24T18:02:37+00:00"
+  },
+  "DIS": {
+   "price": 136.27,
+   "prev_close": 134.94,
+   "at": "2026-12-24T18:02:28+00:00"
+  },
+  "GOOGL": {
+   "price": 292.91,
+   "prev_close": 289.42,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "GS": {
+   "price": 819.19,
+   "prev_close": 815.61,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "JNJ": {
+   "price": 257.76,
+   "prev_close": 256.17,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "JPM": {
+   "price": 311.5,
+   "prev_close": 308.99,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "KO": {
+   "price": 94.07,
+   "prev_close": 93.59,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "LLY": {
+   "price": 1349.81,
+   "prev_close": 1329.23,
+   "at": "2026-12-24T18:00:44+00:00"
+  },
+  "MA": {
+   "price": 685.49,
+   "prev_close": 673.37,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "MCD": {
+   "price": 287.03,
+   "prev_close": 284.84,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "META": {
+   "price": 736.89,
+   "prev_close": 730.22,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "MSFT": {
+   "price": 466.63,
+   "prev_close": 460.21,
+   "at": "2026-12-24T18:00:01+00:00"
+  },
+  "NFLX": {
+   "price": 65.59,
+   "prev_close": 64.75,
+   "at": "2026-12-24T18:00:00+00:00"
+  },
+  "NKE": {
+   "price": 33.29,
+   "prev_close": 33.01,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "NVDA": {
+   "price": 141.83,
+   "prev_close": 140.81,
+   "at": "2026-12-24T18:00:00+00:00"
+  },
+  "PFE": {
+   "price": 26.71,
+   "prev_close": 26.45,
+   "at": "2026-12-24T18:01:35+00:00"
+  },
+  "PG": {
+   "price": 176.49,
+   "prev_close": 175.13,
+   "at": "2026-12-24T18:01:07+00:00"
+  },
+  "SPY": {
+   "price": 740.23,
+   "prev_close": 734.44,
+   "at": "2026-12-24T18:00:00+00:00"
+  },
+  "TSLA": {
+   "price": 393.52,
+   "prev_close": 394.02,
+   "at": "2026-12-24T18:00:00+00:00"
+  },
+  "UNH": {
+   "price": 350.35,
+   "prev_close": 346.31,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "V": {
+   "price": 447.41,
+   "prev_close": 440.76,
+   "at": "2026-12-24T18:00:02+00:00"
+  },
+  "WMT": {
+   "price": 124.71,
+   "prev_close": 123.35,
+   "at": "2026-12-24T18:00:00+00:00"
+  },
+  "XOM": {
+   "price": 160.16,
+   "prev_close": 159.18,
+   "at": "2026-12-24T18:02:40+00:00"
+  }
+ },
+ "runs": {
+  "r1": {
+   "ai": {
+    "total_equity": 103162.18,
+    "cash": 60048.97,
+    "return_pct": 0.03162179999999992,
+    "positions": {
+     "META": {
+      "shares": 16.0,
+      "avg_cost": 712.9019,
+      "price": 736.89,
+      "value": 11790.24,
+      "unrealized": 383.81
+     },
+     "LLY": {
+      "shares": 4.0,
+      "avg_cost": 1174.4123,
+      "price": 1349.81,
+      "value": 5399.24,
+      "unrealized": 701.59
+     },
+     "MA": {
+      "shares": 16.0,
+      "avg_cost": 585.3108,
+      "price": 685.49,
+      "value": 10967.84,
+      "unrealized": 1602.87
+     },
+     "NVDA": {
+      "shares": 14.0,
+      "avg_cost": 145.0925,
+      "price": 141.83,
+      "value": 1985.62,
+      "unrealized": -45.67
+     },
+     "KO": {
+      "shares": 38.0,
+      "avg_cost": 97.6891,
+      "price": 94.07,
+      "value": 3574.66,
+      "unrealized": -137.53
+     },
+     "V": {
+      "shares": 21.0,
+      "avg_cost": 422.494,
+      "price": 447.41,
+      "value": 9395.61,
+      "unrealized": 523.24
+     }
+    }
+   },
+   "random": {
+    "total_equity": 101611.43,
+    "cash": 10231.2,
+    "return_pct": 0.016114299999999915,
+    "positions": {
+     "BAC": {
+      "shares": 2.0,
+      "avg_cost": 44.1521,
+      "price": 47.45,
+      "value": 94.9,
+      "unrealized": 6.6
+     },
+     "AVGO": {
+      "shares": 25.0,
+      "avg_cost": 343.1815,
+      "price": 398.38,
+      "value": 9959.5,
+      "unrealized": 1379.96
+     },
+     "AMD": {
+      "shares": 17.0,
+      "avg_cost": 416.0579,
+      "price": 481.1,
+      "value": 8178.7,
+      "unrealized": 1105.72
+     },
+     "MSFT": {
+      "shares": 19.0,
+      "avg_cost": 544.7622,
+      "price": 466.63,
+      "value": 8865.97,
+      "unrealized": -1484.51
+     },
+     "GOOGL": {
+      "shares": 18.0,
+      "avg_cost": 274.6372,
+      "price": 292.91,
+      "value": 5272.38,
+      "unrealized": 328.91
+     },
+     "MA": {
+      "shares": 28.0,
+      "avg_cost": 640.047,
+      "price": 685.49,
+      "value": 19193.72,
+      "unrealized": 1272.4
+     },
+     "JPM": {
+      "shares": 1.0,
+      "avg_cost": 304.2521,
+      "price": 311.5,
+      "value": 311.5,
+      "unrealized": 7.25
+     },
+     "XOM": {
+      "shares": 90.0,
+      "avg_cost": 163.2716,
+      "price": 160.16,
+      "value": 14414.4,
+      "unrealized": -280.04
+     },
+     "V": {
+      "shares": 22.0,
+      "avg_cost": 415.4576,
+      "price": 447.41,
+      "value": 9843.02,
+      "unrealized": 702.95
+     },
+     "MCD": {
+      "shares": 30.0,
+      "avg_cost": 281.1305,
+      "price": 287.03,
+      "value": 8610.9,
+      "unrealized": 176.99
+     },
+     "NFLX": {
+      "shares": 99.0,
+      "avg_cost": 63.3316,
+      "price": 65.59,
+      "value": 6493.41,
+      "unrealized": 223.58
+     },
+     "NVDA": {
+      "shares": 1.0,
+      "avg_cost": 152.9915,
+      "price": 141.83,
+      "value": 141.83,
+      "unrealized": -11.16
+     }
+    }
+   },
+   "spy_hold": {
+    "total_equity": 98087.95,
+    "cash": 0.0,
+    "return_pct": -0.019120535828714647,
+    "positions": {}
+   },
+   "equal_hold": {
+    "total_equity": 100182.8,
+    "cash": 0.0,
+    "return_pct": 0.0018280051874679515,
+    "positions": {}
+   }
+  }
+ }
+}
