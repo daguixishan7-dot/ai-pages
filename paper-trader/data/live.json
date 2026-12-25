@@ -1,6 +1,6 @@
 {
- "at": "2026-12-24T19:37:39.314039+00:00",
- "as_of_close": "2026-12-23",
+ "at": "2026-12-25T19:24:28.032809+00:00",
+ "as_of_close": "2026-12-24",
  "quotes": {
   "AAPL": {
    "price": 345.67,
@@ -161,10 +161,17 @@
  "runs": {
   "r1": {
    "ai": {
-    "total_equity": 103162.18,
-    "cash": 60048.97,
-    "return_pct": 0.03162179999999992,
+    "total_equity": 103151.89,
+    "cash": 57250.02,
+    "return_pct": 0.031518900000000016,
     "positions": {
+     "AVGO": {
+      "shares": 7.0,
+      "avg_cost": 399.8498,
+      "price": 398.38,
+      "value": 2788.66,
+      "unrealized": -10.29
+     },
      "META": {
       "shares": 16.0,
       "avg_cost": 712.9019,
@@ -309,7 +316,7 @@
    "equal_hold": {
     "total_equity": 100182.8,
     "cash": 0.0,
-    "return_pct": 0.0018280051874679515,
+    "return_pct": 0.001828008964216865,
     "positions": {}
    }
   }
