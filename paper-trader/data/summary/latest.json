@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "as_of": "2026-12-30",
+ "updated": "2027-01-01",
+ "as_of": "2026-12-31",
  "primary_run": "r1",
  "runs": [
   {
@@ -73,7 +73,8 @@
      "2026-12-24",
      "2026-12-28",
      "2026-12-29",
-     "2026-12-30"
+     "2026-12-30",
+     "2026-12-31"
     ],
     "accounts": [
      {
@@ -146,7 +147,8 @@
        103151.89,
        103022.18,
        102856.84,
-       102199.21
+       102199.21,
+       101565.68
       ]
      },
      {
@@ -219,7 +221,8 @@
        101611.43,
        101530.74,
        101337.34,
-       100399.05
+       100399.05,
+       99805.22
       ]
      },
      {
@@ -292,7 +295,8 @@
        98087.94,
        97869.31,
        97563.21,
-       96680.69
+       96680.69,
+       95859.12
       ]
      },
      {
@@ -365,22 +369,23 @@
        100182.8,
        100120.88,
        99860.34,
-       98956.08
+       98956.08,
+       98363.66
       ]
      }
     ]
    },
    "totals": {
-    "ai": 102199.21,
-    "random": 100399.05,
-    "spy_hold": 96680.69,
-    "equal_hold": 98956.08
+    "ai": 101565.68,
+    "random": 99805.22,
+    "spy_hold": 95859.12,
+    "equal_hold": 98363.66
    },
    "account": {
-    "cash": 53115.11,
-    "holdings_value": 49084.1,
-    "total_equity": 102199.21,
-    "return_pct": 0.022
+    "cash": 50235.87,
+    "holdings_value": 51329.81,
+    "total_equity": 101565.68,
+    "return_pct": 0.0157
    },
    "positions": [
     {
@@ -388,89 +393,122 @@
      "sector": "Technology",
      "shares": 18.0,
      "avg_cost": 714.4465,
-     "price": 705.19,
-     "value": 12693.42,
-     "unrealized": -166.62,
-     "return_pct": -0.013,
-     "weight": 0.1242
+     "price": 703.13,
+     "value": 12656.34,
+     "unrealized": -203.7,
+     "return_pct": -0.0158,
+     "weight": 0.1246
     },
     {
      "ticker": "V",
      "sector": "Financials",
      "shares": 27.0,
      "avg_cost": 427.9138,
-     "price": 443.11,
-     "value": 11963.97,
-     "unrealized": 410.3,
-     "return_pct": 0.0355,
-     "weight": 0.1171
+     "price": 434.24,
+     "value": 11724.48,
+     "unrealized": 170.81,
+     "return_pct": 0.0148,
+     "weight": 0.1154
     },
     {
      "ticker": "MA",
      "sector": "Financials",
      "shares": 16.0,
      "avg_cost": 585.3108,
-     "price": 676.52,
-     "value": 10824.32,
-     "unrealized": 1459.35,
-     "return_pct": 0.1558,
-     "weight": 0.1059
+     "price": 663.6,
+     "value": 10617.6,
+     "unrealized": 1252.63,
+     "return_pct": 0.1338,
+     "weight": 0.1045
     },
     {
      "ticker": "LLY",
      "sector": "Healthcare",
      "shares": 4.0,
      "avg_cost": 1174.4123,
-     "price": 1339.25,
-     "value": 5357.0,
-     "unrealized": 659.35,
-     "return_pct": 0.1404,
-     "weight": 0.0524
+     "price": 1326.73,
+     "value": 5306.92,
+     "unrealized": 609.27,
+     "return_pct": 0.1297,
+     "weight": 0.0523
     },
     {
      "ticker": "KO",
      "sector": "Consumer",
      "shares": 38.0,
      "avg_cost": 97.6891,
-     "price": 94.11,
-     "value": 3576.18,
-     "unrealized": -136.01,
-     "return_pct": -0.0366,
-     "weight": 0.035
+     "price": 93.24,
+     "value": 3543.12,
+     "unrealized": -169.07,
+     "return_pct": -0.0455,
+     "weight": 0.0349
+    },
+    {
+     "ticker": "MCD",
+     "sector": "Consumer",
+     "shares": 10.0,
+     "avg_cost": 287.9239,
+     "price": 288.55,
+     "value": 2885.5,
+     "unrealized": 6.26,
+     "return_pct": 0.0022,
+     "weight": 0.0284
     },
     {
      "ticker": "AVGO",
      "sector": "Technology",
      "shares": 7.0,
      "avg_cost": 399.8498,
-     "price": 393.69,
-     "value": 2755.83,
-     "unrealized": -43.12,
-     "return_pct": -0.0154,
-     "weight": 0.027
+     "price": 386.85,
+     "value": 2707.95,
+     "unrealized": -91.0,
+     "return_pct": -0.0325,
+     "weight": 0.0267
     },
     {
      "ticker": "NVDA",
      "sector": "Technology",
      "shares": 14.0,
      "avg_cost": 145.0925,
-     "price": 136.67,
-     "value": 1913.38,
-     "unrealized": -117.92,
-     "return_pct": -0.0581,
-     "weight": 0.0187
+     "price": 134.85,
+     "value": 1887.9,
+     "unrealized": -143.39,
+     "return_pct": -0.0706,
+     "weight": 0.0186
     }
    ],
    "pending_orders": [
     {
+     "ticker": "NVDA",
+     "side": "SELL",
+     "shares": 14,
+     "created_date": "2026-12-31",
+     "confidence": 0.52
+    },
+    {
      "ticker": "MCD",
      "side": "BUY",
-     "shares": 10,
-     "created_date": "2026-12-30",
-     "confidence": 0.52
+     "shares": 5,
+     "created_date": "2026-12-31",
+     "confidence": 0.53
+    },
+    {
+     "ticker": "CVX",
+     "side": "BUY",
+     "shares": 11,
+     "created_date": "2026-12-31",
+     "confidence": 0.51
     }
    ],
    "trades": [
+    {
+     "date": "2026-12-31",
+     "ticker": "MCD",
+     "side": "BUY",
+     "shares": 10.0,
+     "price": 287.9239,
+     "value": 2879.24
+    },
     {
      "date": "2026-12-29",
      "ticker": "META",
@@ -1476,7 +1514,8 @@
    "2026-12-24",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "accounts": [
    {
@@ -1549,7 +1588,8 @@
      103151.89,
      103022.18,
      102856.84,
-     102199.21
+     102199.21,
+     101565.68
     ]
    },
    {
@@ -1622,7 +1662,8 @@
      101611.43,
      101530.74,
      101337.34,
-     100399.05
+     100399.05,
+     99805.22
     ]
    },
    {
@@ -1695,7 +1736,8 @@
      98087.94,
      97869.31,
      97563.21,
-     96680.69
+     96680.69,
+     95859.12
     ]
    },
    {
@@ -1768,22 +1810,23 @@
      100182.8,
      100120.88,
      99860.34,
-     98956.08
+     98956.08,
+     98363.66
     ]
    }
   ]
  },
  "totals": {
-  "ai": 102199.21,
-  "random": 100399.05,
-  "spy_hold": 96680.69,
-  "equal_hold": 98956.08
+  "ai": 101565.68,
+  "random": 99805.22,
+  "spy_hold": 95859.12,
+  "equal_hold": 98363.66
  },
  "account": {
-  "cash": 53115.11,
-  "holdings_value": 49084.1,
-  "total_equity": 102199.21,
-  "return_pct": 0.022
+  "cash": 50235.87,
+  "holdings_value": 51329.81,
+  "total_equity": 101565.68,
+  "return_pct": 0.0157
  },
  "positions": [
   {
@@ -1791,89 +1834,122 @@
    "sector": "Technology",
    "shares": 18.0,
    "avg_cost": 714.4465,
-   "price": 705.19,
-   "value": 12693.42,
-   "unrealized": -166.62,
-   "return_pct": -0.013,
-   "weight": 0.1242
+   "price": 703.13,
+   "value": 12656.34,
+   "unrealized": -203.7,
+   "return_pct": -0.0158,
+   "weight": 0.1246
   },
   {
    "ticker": "V",
    "sector": "Financials",
    "shares": 27.0,
    "avg_cost": 427.9138,
-   "price": 443.11,
-   "value": 11963.97,
-   "unrealized": 410.3,
-   "return_pct": 0.0355,
-   "weight": 0.1171
+   "price": 434.24,
+   "value": 11724.48,
+   "unrealized": 170.81,
+   "return_pct": 0.0148,
+   "weight": 0.1154
   },
   {
    "ticker": "MA",
    "sector": "Financials",
    "shares": 16.0,
    "avg_cost": 585.3108,
-   "price": 676.52,
-   "value": 10824.32,
-   "unrealized": 1459.35,
-   "return_pct": 0.1558,
-   "weight": 0.1059
+   "price": 663.6,
+   "value": 10617.6,
+   "unrealized": 1252.63,
+   "return_pct": 0.1338,
+   "weight": 0.1045
   },
   {
    "ticker": "LLY",
    "sector": "Healthcare",
    "shares": 4.0,
    "avg_cost": 1174.4123,
-   "price": 1339.25,
-   "value": 5357.0,
-   "unrealized": 659.35,
-   "return_pct": 0.1404,
-   "weight": 0.0524
+   "price": 1326.73,
+   "value": 5306.92,
+   "unrealized": 609.27,
+   "return_pct": 0.1297,
+   "weight": 0.0523
   },
   {
    "ticker": "KO",
    "sector": "Consumer",
    "shares": 38.0,
    "avg_cost": 97.6891,
-   "price": 94.11,
-   "value": 3576.18,
-   "unrealized": -136.01,
-   "return_pct": -0.0366,
-   "weight": 0.035
+   "price": 93.24,
+   "value": 3543.12,
+   "unrealized": -169.07,
+   "return_pct": -0.0455,
+   "weight": 0.0349
+  },
+  {
+   "ticker": "MCD",
+   "sector": "Consumer",
+   "shares": 10.0,
+   "avg_cost": 287.9239,
+   "price": 288.55,
+   "value": 2885.5,
+   "unrealized": 6.26,
+   "return_pct": 0.0022,
+   "weight": 0.0284
   },
   {
    "ticker": "AVGO",
    "sector": "Technology",
    "shares": 7.0,
    "avg_cost": 399.8498,
-   "price": 393.69,
-   "value": 2755.83,
-   "unrealized": -43.12,
-   "return_pct": -0.0154,
-   "weight": 0.027
+   "price": 386.85,
+   "value": 2707.95,
+   "unrealized": -91.0,
+   "return_pct": -0.0325,
+   "weight": 0.0267
   },
   {
    "ticker": "NVDA",
    "sector": "Technology",
    "shares": 14.0,
    "avg_cost": 145.0925,
-   "price": 136.67,
-   "value": 1913.38,
-   "unrealized": -117.92,
-   "return_pct": -0.0581,
-   "weight": 0.0187
+   "price": 134.85,
+   "value": 1887.9,
+   "unrealized": -143.39,
+   "return_pct": -0.0706,
+   "weight": 0.0186
   }
  ],
  "pending_orders": [
   {
+   "ticker": "NVDA",
+   "side": "SELL",
+   "shares": 14,
+   "created_date": "2026-12-31",
+   "confidence": 0.52
+  },
+  {
    "ticker": "MCD",
    "side": "BUY",
-   "shares": 10,
-   "created_date": "2026-12-30",
-   "confidence": 0.52
+   "shares": 5,
+   "created_date": "2026-12-31",
+   "confidence": 0.53
+  },
+  {
+   "ticker": "CVX",
+   "side": "BUY",
+   "shares": 11,
+   "created_date": "2026-12-31",
+   "confidence": 0.51
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-31",
+   "ticker": "MCD",
+   "side": "BUY",
+   "shares": 10.0,
+   "price": 287.9239,
+   "value": 2879.24
+  },
   {
    "date": "2026-12-29",
    "ticker": "META",
@@ -2804,6 +2880,7 @@
   }
  ],
  "days": [
+  "2026-12-31",
   "2026-12-30",
   "2026-12-29",
   "2026-12-28",
@@ -2899,40 +2976,40 @@
   {
    "source": "chair",
    "label": "議長",
-   "n": 296,
-   "accuracy": 0.564,
+   "n": 301,
+   "accuracy": 0.565,
    "avg_stated_confidence": 0.512,
-   "calibration_gap": -0.052,
+   "calibration_gap": -0.053,
    "avg_residual_on_directional": 0.0304,
    "reliable": true
   },
   {
    "source": "fundamental",
    "label": "ファンダメンタルズ",
-   "n": 19,
-   "accuracy": 0.474,
-   "avg_stated_confidence": 0.376,
-   "calibration_gap": -0.098,
-   "avg_residual_on_directional": 0.0076,
+   "n": 21,
+   "accuracy": 0.476,
+   "avg_stated_confidence": 0.386,
+   "calibration_gap": -0.09,
+   "avg_residual_on_directional": 0.0452,
    "reliable": false
   },
   {
    "source": "technical",
    "label": "テクニカル",
-   "n": 355,
-   "accuracy": 0.575,
+   "n": 357,
+   "accuracy": 0.577,
    "avg_stated_confidence": 0.55,
-   "calibration_gap": -0.025,
+   "calibration_gap": -0.027,
    "avg_residual_on_directional": 0.0161,
    "reliable": true
   },
   {
    "source": "macro",
    "label": "マクロ",
-   "n": 279,
-   "accuracy": 0.577,
+   "n": 287,
+   "accuracy": 0.571,
    "avg_stated_confidence": 0.474,
-   "calibration_gap": -0.103,
+   "calibration_gap": -0.097,
    "avg_residual_on_directional": 0.0646,
    "reliable": true
   }
@@ -2941,17 +3018,17 @@
  "calibration": [
   {
    "range": "0.0-0.5",
-   "n": 247,
+   "n": 253,
    "stated_confidence": 0.44,
-   "actual_accuracy": 0.555,
-   "gap": -0.115
+   "actual_accuracy": 0.549,
+   "gap": -0.109
   },
   {
    "range": "0.5-0.6",
-   "n": 622,
-   "stated_confidence": 0.528,
-   "actual_accuracy": 0.587,
-   "gap": -0.059
+   "n": 633,
+   "stated_confidence": 0.527,
+   "actual_accuracy": 0.588,
+   "gap": -0.06
   },
   {
    "range": "0.6-0.7",
@@ -2969,39 +3046,39 @@
   }
  ],
  "predictions": {
-  "recorded": 1857,
-  "scored": 949,
-  "awaiting": 908,
+  "recorded": 1890,
+  "scored": 966,
+  "awaiting": 924,
   "scorecard": {
    "chair": {
-    "n": 296,
-    "accuracy": 0.564,
+    "n": 301,
+    "accuracy": 0.565,
     "avg_stated_confidence": 0.512,
-    "calibration_gap": -0.052,
+    "calibration_gap": -0.053,
     "avg_residual_on_directional": 0.0304,
     "reliable": true
    },
    "fundamental": {
-    "n": 19,
-    "accuracy": 0.474,
-    "avg_stated_confidence": 0.376,
-    "calibration_gap": -0.098,
-    "avg_residual_on_directional": 0.0076,
+    "n": 21,
+    "accuracy": 0.476,
+    "avg_stated_confidence": 0.386,
+    "calibration_gap": -0.09,
+    "avg_residual_on_directional": 0.0452,
     "reliable": false
    },
    "technical": {
-    "n": 355,
-    "accuracy": 0.575,
+    "n": 357,
+    "accuracy": 0.577,
     "avg_stated_confidence": 0.55,
-    "calibration_gap": -0.025,
+    "calibration_gap": -0.027,
     "avg_residual_on_directional": 0.0161,
     "reliable": true
    },
    "macro": {
-    "n": 279,
-    "accuracy": 0.577,
+    "n": 287,
+    "accuracy": 0.571,
     "avg_stated_confidence": 0.474,
-    "calibration_gap": -0.103,
+    "calibration_gap": -0.097,
     "avg_residual_on_directional": 0.0646,
     "reliable": true
    },
@@ -3010,17 +3087,17 @@
   "calibration": [
    {
     "range": "0.0-0.5",
-    "n": 247,
+    "n": 253,
     "stated_confidence": 0.44,
-    "actual_accuracy": 0.555,
-    "gap": -0.115
+    "actual_accuracy": 0.549,
+    "gap": -0.109
    },
    {
     "range": "0.5-0.6",
-    "n": 622,
-    "stated_confidence": 0.528,
-    "actual_accuracy": 0.587,
-    "gap": -0.059
+    "n": 633,
+    "stated_confidence": 0.527,
+    "actual_accuracy": 0.588,
+    "gap": -0.06
    },
    {
     "range": "0.6-0.7",
